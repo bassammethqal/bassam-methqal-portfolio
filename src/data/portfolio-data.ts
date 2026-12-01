@@ -329,5 +329,46 @@ export const portfolioData: PortfolioConfig = {
       ],
       accentColor: "#2563EB",
     },
+    {
+      id: "quickquote-studio",
+      slug: "quickquote-studio",
+      title: {
+        ar: "كويك كوت ستوديو — تصميم الاقتباسات والكاروسيل (QuickQuote Studio)",
+        en: "QuickQuote Studio — Quotes & Carousel Creator",
+      },
+      summary: {
+        ar: "استوديو ويب تفاعلي لتصميم بطاقات الاقتباسات ومنشورات الكاروسيل الاحترافية لمنصات التواصل الاجتماعي.",
+        en: "Interactive web studio for designing high-craft quote cards and multi-slide social media carousels.",
+      },
+      description: {
+        ar: "أداة تصميم رقمية متخصصة تتيح لصنّاع المحتوى إنشاء بطاقات اقتباسات ومنشورات كاروسيل متعددة الشرائح بمرونة عالية، مع تخصيص الألوان والخطوط والهوية البصرية وتصديرها بجودة عالية مباشرة من المتصفح.",
+        en: "A dedicated web-based design studio empowering creators to craft visually cohesive quote cards and multi-slide carousels with customizable typography, themes, and instant high-resolution export.",
+      },
+      category: "design",
+      categoryLabel: {
+        ar: "استوديو تصميم ومحتوى",
+        en: "Design & Content Studio",
+      },
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Canvas / Export"],
+      status: "completed",
+      statusLabel: {
+        ar: "مكتمل ومتاح",
+        en: "Active & Deployed",
+      },
+      badge: {
+        ar: "استوديو اقتباسات وكاروسيل // LIVE",
+        en: "QUOTE_STUDIO // ACTIVE",
+      },
+      githubUrl: "https://github.com/bassammethqal/quickquote-studio",
+      liveUrl: "https://quickquote-studio.vercel.app",
+      liveLinks: [
+        {
+          label: { ar: "المعاينة المباشرة", en: "Live Studio" },
+          url: "https://quickquote-studio.vercel.app",
+          role: "user",
+        },
+      ],
+      accentColor: "#2563EB",
+    },
   ],
 };

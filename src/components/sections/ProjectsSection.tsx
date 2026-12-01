@@ -13,10 +13,11 @@ export function ProjectsSection() {
   const [activeFilter, setActiveFilter] = useState<string>("all");
 
   const filterTabs = [
-    { key: "all", label: language === "ar" ? "كافة المشاريع (3)" : "All Projects (3)" },
+    { key: "all", label: language === "ar" ? "كافة المشاريع (4)" : "All Projects (4)" },
     { key: "studyflow", label: language === "ar" ? "مشروع الطالب" : "Student Project" },
     { key: "malaebi", label: language === "ar" ? "مشروع حجز ملاعب" : "Stadium Booking" },
     { key: "mareb-events", label: language === "ar" ? "مشروع حجز صالات" : "Halls Booking" },
+    { key: "quickquote-studio", label: language === "ar" ? "استوديو الاقتباسات" : "Quote Studio" },
   ];
 
   const filteredProjects = portfolioData.projects.filter((project) => {
@@ -139,6 +140,45 @@ export function ProjectsSection() {
             <div dir="ltr" className="flex flex-wrap items-center justify-between gap-1.5 text-[9px] sm:text-[10px] text-slate-500 font-mono">
               <span>DATABASE: POSTGRESQL (SUPABASE)</span>
               <span className="text-[#2563EB] dark:text-[#60A5FA] font-bold">MARIB CITY</span>
+            </div>
+          </div>
+        );
+
+      case "quickquote-studio":
+        return (
+          <div className="w-full h-full p-4 sm:p-5 flex flex-col justify-between gap-3 bg-slate-100 dark:bg-[#080B11] text-slate-800 dark:text-slate-200 font-mono text-xs select-none border-b border-slate-200 dark:border-white/10">
+            <div dir="ltr" className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-white/10 pb-2.5">
+              <div className="flex items-center gap-1.5 min-w-0">
+                <span className="w-2 h-2 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-slate-400 dark:bg-slate-600 shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-[#2563EB] shrink-0" />
+                <span className="text-[10px] text-slate-500 dark:text-slate-400 ml-1.5 font-mono truncate">quickquote-studio.vercel.app</span>
+              </div>
+              <span className="text-[9px] sm:text-[10px] text-[#2563EB] dark:text-[#60A5FA] px-2 py-0.5 rounded-full bg-[#2563EB]/10 dark:bg-[#2563EB]/15 border border-[#2563EB]/30 dark:border-[#2563EB]/40 font-bold whitespace-nowrap shrink-0">
+                CAROUSEL &amp; QUOTES
+              </span>
+            </div>
+
+            <div className="p-3 sm:p-3.5 rounded-2xl bg-white dark:bg-[#0D131F] border border-slate-200 dark:border-white/10 flex items-center justify-between gap-3 shadow-xs dark:shadow-md">
+              <div className="min-w-0">
+                <span dir="ltr" className="text-[10px] text-[#2563EB] dark:text-[#60A5FA] font-bold block">QUICKQUOTE // DESIGN STUDIO</span>
+                <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white block font-thmanyah mt-0.5">استوديو إنشاء الاقتباسات والكاروسيل</span>
+                <span className="text-[10px] text-slate-600 dark:text-slate-300 font-bold flex items-center gap-1.5 mt-1">
+                  <span className="relative flex h-2 w-2 shrink-0">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#3B82F6] opacity-75" />
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[#2563EB]" />
+                  </span>
+                  <span>تصميم الشرائح وتصدير الصور بجودة عالية</span>
+                </span>
+              </div>
+              <div className="px-2.5 sm:px-3 py-1.5 rounded-xl bg-[#2563EB] text-white text-[10px] sm:text-[11px] font-black shadow-[0_0_15px_rgba(37,99,235,0.4)] whitespace-nowrap shrink-0">
+                {language === "ar" ? "استوديو" : "STUDIO"}
+              </div>
+            </div>
+
+            <div dir="ltr" className="flex flex-wrap items-center justify-between gap-1.5 text-[9px] sm:text-[10px] text-slate-500 font-mono">
+              <span>NEXT.JS • TYPESCRIPT • TAILWIND</span>
+              <span className="text-[#2563EB] dark:text-[#60A5FA] font-bold">LIVE DEPLOYMENT</span>
             </div>
           </div>
         );
