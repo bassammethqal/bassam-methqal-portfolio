@@ -34,7 +34,7 @@ export function JourneySection() {
                 key={idx}
                 initial={{ opacity: 0, x: -25 }}
                 whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: false, amount: 0.15 }}
+                viewport={{ once: false, amount: 0.05 }}
                 transition={{ duration: 0.6, delay: idx * 0.1 }}
                 className="relative flex items-start gap-4 sm:gap-10 group"
               >
@@ -50,7 +50,7 @@ export function JourneySection() {
                 </motion.div>
 
                 {/* Milestone Card */}
-                <div className="flex-1 min-w-0 p-5 sm:p-10 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_20px_45px_rgba(37,99,235,0.25)] relative overflow-hidden transition-all duration-300">
+                <div className="flex-1 min-w-0 p-5 sm:p-10 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 md:backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_20px_45px_rgba(37,99,235,0.25)] relative overflow-hidden transition-all duration-300">
                   <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
                     <span className="px-3 py-1 rounded-lg text-xs font-mono font-bold bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 text-[#2563EB] dark:text-[#60A5FA] shadow-xs">
                       {milestone.period}
@@ -87,7 +87,7 @@ export function JourneySection() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: false }}
-          className="max-w-2xl mx-auto mt-16 p-5 rounded-2xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 backdrop-blur-xl text-center text-xs font-mono text-slate-600 dark:text-slate-400 shadow-sm flex items-center justify-center gap-2"
+          className="max-w-2xl mx-auto mt-16 p-5 rounded-2xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl text-center text-xs font-mono text-slate-600 dark:text-slate-400 shadow-sm flex items-center justify-center gap-2"
         >
           <Sparkles className="w-4 h-4 text-[#2563EB] dark:text-[#3B82F6]" />
           <span>{t.journey.notice}</span>

@@ -20,10 +20,17 @@ export default function Home() {
     <main className="relative min-h-screen transition-colors duration-500 overflow-x-hidden bg-slate-50 dark:bg-[#080B11] text-slate-900 dark:text-[#F8FAFC] selection:bg-[#2563EB] selection:text-white">
       {/* Unified Ambient Atmosphere (Single Signature Color: Electric Blue) */}
       <div className="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
-        {/* Unified Blue Ambient Aura */}
-        <div className="absolute -top-32 -start-32 w-[700px] h-[700px] rounded-full bg-[#2563EB]/[0.06] dark:bg-[#2563EB]/[0.09] blur-[160px] animate-pulse" />
-        <div className="absolute top-1/2 -end-40 w-[650px] h-[650px] rounded-full bg-[#2563EB]/[0.05] dark:bg-[#2563EB]/[0.07] blur-[160px]" />
-        <div className="absolute -bottom-32 start-1/3 w-[600px] h-[600px] rounded-full bg-[#2563EB]/[0.04] dark:bg-[#2563EB]/[0.06] blur-[150px]" />
+        {/* Lightweight radial glow for mobile + full blur orbs on desktop */}
+        <div
+          className="absolute inset-0 md:hidden"
+          style={{
+            background:
+              "radial-gradient(circle at 15% 15%, rgba(37,99,235,0.08), transparent 45%), radial-gradient(circle at 85% 55%, rgba(37,99,235,0.06), transparent 45%)",
+          }}
+        />
+        <div className="hidden md:block absolute -top-32 -start-32 w-[700px] h-[700px] rounded-full bg-[#2563EB]/[0.06] dark:bg-[#2563EB]/[0.09] blur-[160px]" />
+        <div className="hidden md:block absolute top-1/2 -end-40 w-[650px] h-[650px] rounded-full bg-[#2563EB]/[0.05] dark:bg-[#2563EB]/[0.07] blur-[160px]" />
+        <div className="hidden md:block absolute -bottom-32 start-1/3 w-[600px] h-[600px] rounded-full bg-[#2563EB]/[0.04] dark:bg-[#2563EB]/[0.06] blur-[150px]" />
         {/* Fine Architectural Blueprint Grid */}
         <div className="absolute inset-0 bg-cyber-grid opacity-25 dark:opacity-40" />
       </div>

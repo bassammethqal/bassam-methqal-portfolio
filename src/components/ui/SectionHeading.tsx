@@ -27,7 +27,7 @@ export function SectionHeading({
     <motion.div
       initial={{ opacity: 0, y: 25 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: false, amount: 0.2 }}
+      viewport={{ once: false, amount: 0.05 }}
       transition={{ duration: 0.6 }}
       className={cn(
         "mb-16 sm:mb-20 md:mb-24 relative",

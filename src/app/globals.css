@@ -381,3 +381,12 @@ body {
   background-color: #FAF8F5;
   color: #141312;
 }
+
+/* Mobile GPU Performance Optimization: prevent image flicker & scroll lag */
+@media (max-width: 767px) {
+  .spatial-glass-panel,
+  .spatial-glass-card {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}

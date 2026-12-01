@@ -80,10 +80,10 @@ export function SkillsSection() {
                   layout
                   initial={{ opacity: 0, scale: 0.95 }}
                   whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: false, amount: 0.15 }}
+                  viewport={{ once: false, amount: 0.05 }}
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ duration: 0.4 }}
-                  className="p-6 sm:p-10 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_15px_35px_rgba(37,99,235,0.25)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
+                  className="p-6 sm:p-10 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 md:backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_15px_35px_rgba(37,99,235,0.25)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-3 mb-6 pb-4 border-b border-slate-200 dark:border-white/10">

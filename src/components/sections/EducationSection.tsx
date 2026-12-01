@@ -31,11 +31,11 @@ export function EducationSection() {
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: false, amount: 0.15 }}
+            viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6 }}
             className="lg:col-span-7"
           >
-            <div className="p-8 sm:p-12 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 border-s-4 border-s-[#2563EB] backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.25)] space-y-8 relative overflow-hidden transition-all duration-300">
+            <div className="p-8 sm:p-12 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 border-s-4 border-s-[#2563EB] md:backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.25)] space-y-8 relative overflow-hidden transition-all duration-300">
               <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-5">
                 <div className="flex items-start gap-4 sm:gap-5">
                   <div className="p-4 rounded-2xl bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 shrink-0 shadow-sm mt-1 text-[#2563EB] dark:text-[#3B82F6]">
@@ -89,9 +89,9 @@ export function EducationSection() {
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: false, amount: 0.15 }}
+            viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6, delay: 0.15 }}
-            className="lg:col-span-5 p-8 sm:p-10 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.25)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
+            className="lg:col-span-5 p-8 sm:p-10 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 md:backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.25)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
           >
             <div className="space-y-5">
               <div className="flex items-center gap-3.5">

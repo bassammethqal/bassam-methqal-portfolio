@@ -52,10 +52,10 @@ export function InterestsSection() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.15 }}
+            viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6, delay: 0.1 }}
             whileHover={{ y: -5, transition: { duration: 0.25 } }}
-            className="lg:col-span-7 group p-6 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
+            className="lg:col-span-7 group p-6 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
           >
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
@@ -120,10 +120,10 @@ export function InterestsSection() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.15 }}
+            viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             whileHover={{ y: -5, transition: { duration: 0.25 } }}
-            className="lg:col-span-5 group p-6 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
+            className="lg:col-span-5 group p-6 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
           >
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
@@ -184,10 +184,10 @@ export function InterestsSection() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.15 }}
+            viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             whileHover={{ y: -5, transition: { duration: 0.25 } }}
-            className="lg:col-span-5 group p-8 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
+            className="lg:col-span-5 group p-8 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
           >
             <div>
               <div className="flex items-center justify-between mb-6">
@@ -254,10 +254,10 @@ export function InterestsSection() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.15 }}
+            viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6, delay: 0.4 }}
             whileHover={{ y: -5, transition: { duration: 0.25 } }}
-            className="lg:col-span-7 group p-8 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
+            className="lg:col-span-7 group p-8 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
           >
             <div>
               <div className="flex items-center justify-between mb-6">

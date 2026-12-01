@@ -104,7 +104,7 @@ export function ContactSection() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.15 }}
+            viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6 }}
             className="lg:col-span-5 space-y-8"
           >
@@ -124,7 +124,7 @@ export function ContactSection() {
             <div className="space-y-4">
               {/* Email (Clickable mailto + Copy button) */}
               {email ? (
-                <div className="group p-4 sm:p-6 rounded-2xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-sm dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_15px_35px_rgba(37,99,235,0.2)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 transition-all duration-300">
+                <div className="group p-4 sm:p-6 rounded-2xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 md:backdrop-blur-xl shadow-sm dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_15px_35px_rgba(37,99,235,0.2)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 transition-all duration-300">
                   <div className="flex items-center gap-3.5 min-w-0">
                     <div className="p-3 rounded-2xl bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 text-[#2563EB] dark:text-[#3B82F6] group-hover:border-[#2563EB]/50 transition-colors shrink-0 shadow-xs">
                       <Mail className="w-5 h-5" />
@@ -167,7 +167,7 @@ export function ContactSection() {
 
               {/* WhatsApp Account Card */}
               {whatsapp ? (
-                <div className="group p-5 sm:p-6 rounded-2xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-sm dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_15px_35px_rgba(37,99,235,0.2)] flex items-center justify-between gap-4 transition-all duration-300">
+                <div className="group p-5 sm:p-6 rounded-2xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 md:backdrop-blur-xl shadow-sm dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_15px_35px_rgba(37,99,235,0.2)] flex items-center justify-between gap-4 transition-all duration-300">
                   <div className="flex items-center gap-4 min-w-0">
                     <div className="p-3 rounded-2xl bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 text-[#2563EB] dark:text-[#3B82F6] group-hover:border-[#2563EB]/50 transition-colors shrink-0 shadow-xs">
                       <MessageCircle className="w-5 h-5" />
@@ -211,7 +211,7 @@ export function ContactSection() {
               ) : null}
 
               {/* Location Stamp */}
-              <div className="p-4 sm:p-6 rounded-2xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-sm dark:cyber-card-shadow flex items-center gap-4">
+              <div className="p-4 sm:p-6 rounded-2xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 md:backdrop-blur-xl shadow-sm dark:cyber-card-shadow flex items-center gap-4">
                 <div className="p-3 rounded-2xl bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 text-[#2563EB] dark:text-[#3B82F6] shrink-0 shadow-xs">
                   <MapPin className="w-5 h-5" />
                 </div>
@@ -227,7 +227,7 @@ export function ContactSection() {
               </div>
 
               {/* Availability Status */}
-              <div className="p-5 sm:p-6 rounded-2xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-sm dark:cyber-card-shadow flex items-start gap-4">
+              <div className="p-5 sm:p-6 rounded-2xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 md:backdrop-blur-xl shadow-sm dark:cyber-card-shadow flex items-start gap-4">
                 <div className="p-3 rounded-2xl bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 text-[#2563EB] dark:text-[#3B82F6] shrink-0 mt-0.5 shadow-xs">
                   <Activity className="w-5 h-5 animate-pulse" />
                 </div>
@@ -279,11 +279,11 @@ export function ContactSection() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.15 }}
+            viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6, delay: 0.15 }}
             className="lg:col-span-7"
           >
-            <div className="p-6 sm:p-12 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 border-s-4 border-s-[#2563EB] backdrop-blur-xl shadow-lg dark:cyber-card-shadow relative overflow-hidden">
+            <div className="p-6 sm:p-12 rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 border-s-4 border-s-[#2563EB] md:backdrop-blur-xl shadow-lg dark:cyber-card-shadow relative overflow-hidden">
               <div className="flex items-center justify-between pb-5 border-b border-slate-200 dark:border-white/10 mb-8">
                 <div className="flex items-center gap-2">
                   <span className="relative flex h-2 w-2">

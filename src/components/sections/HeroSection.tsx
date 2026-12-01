@@ -45,20 +45,20 @@ export function HeroSection() {
       id="hero"
       className="relative min-h-[96vh] flex flex-col justify-between pt-28 pb-12 lg:pt-36 lg:pb-16 overflow-hidden bg-slate-50 dark:bg-[#080B11] bg-cyber-grid transition-colors duration-500"
     >
-      {/* Ambient Glow Aura */}
+      {/* Ambient Glow Aura (Desktop only to prevent mobile GPU lag) */}
       <motion.div
         animate={{ opacity: [0.25, 0.5, 0.25], scale: [1, 1.05, 1] }}
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute top-1/4 -start-32 w-[550px] h-[550px] rounded-full bg-[#2563EB]/10 dark:bg-[#2563EB]/15 blur-[160px] pointer-events-none -z-10"
+        className="hidden md:block absolute top-1/4 -start-32 w-[550px] h-[550px] rounded-full bg-[#2563EB]/10 dark:bg-[#2563EB]/15 blur-[160px] pointer-events-none -z-10"
       />
       <motion.div
         animate={{ opacity: [0.2, 0.45, 0.2], scale: [1, 1.08, 1] }}
         transition={{ duration: 7, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-        className="absolute top-1/3 -end-32 w-[500px] h-[500px] rounded-full bg-[#2563EB]/8 dark:bg-[#2563EB]/12 blur-[160px] pointer-events-none -z-10"
+        className="hidden md:block absolute top-1/3 -end-32 w-[500px] h-[500px] rounded-full bg-[#2563EB]/8 dark:bg-[#2563EB]/12 blur-[160px] pointer-events-none -z-10"
       />
 
       {/* Edge-to-Edge Continuous Running Marquee */}
-      <div className="w-full border-y border-slate-200 dark:border-white/10 bg-white/80 dark:bg-[#0D131F]/90 py-3 backdrop-blur-xl overflow-hidden select-none mb-10 sm:mb-14 shadow-sm dark:shadow-lg dark:shadow-black/40">
+      <div className="w-full border-y border-slate-200 dark:border-white/10 bg-white/90 dark:bg-[#0D131F]/95 py-3 md:backdrop-blur-xl overflow-hidden select-none mb-10 sm:mb-14 shadow-sm dark:shadow-lg dark:shadow-black/40">
         <div className="flex items-center gap-8 text-[11px] font-mono tracking-[0.25em] text-slate-600 dark:text-slate-400 uppercase whitespace-nowrap animate-marquee">
           <span className="text-[#2563EB] dark:text-[#3B82F6] flex items-center gap-1.5 font-bold">
             <Radio className="w-3.5 h-3.5 animate-pulse text-[#2563EB]" />
@@ -135,7 +135,7 @@ export function HeroSection() {
             {/* Statement Console */}
             <motion.div
               variants={itemVariants}
-              className="p-6 sm:p-7 rounded-2xl bg-white/90 dark:bg-[#0D131F]/85 border border-slate-200 dark:border-white/10 border-s-4 border-s-[#2563EB] backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-2xl relative overflow-hidden"
+              className="p-6 sm:p-7 rounded-2xl bg-white/90 dark:bg-[#0D131F]/85 border border-slate-200 dark:border-white/10 border-s-4 border-s-[#2563EB] md:backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-2xl relative overflow-hidden"
             >
               <div className="flex items-center justify-between text-[10px] font-mono text-slate-500 dark:text-slate-400 pb-2 mb-3 border-b border-slate-200 dark:border-white/5">
                 <span className="flex items-center gap-1.5 text-[#2563EB] dark:text-[#60A5FA] font-bold">
@@ -193,27 +193,27 @@ export function HeroSection() {
             transition={{ duration: 0.8 }}
             className="lg:col-span-5 flex justify-center lg:justify-end relative z-10"
           >
-            {/* Continuous floating wrapper */}
+            {/* Continuous floating wrapper (GPU-composited, zero nested blur flicker) */}
             <motion.div
-              animate={{ y: [0, -10, 0] }}
+              animate={{ y: [0, -8, 0] }}
               transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-              className="relative group w-full max-w-[295px] sm:max-w-[380px] lg:max-w-[420px]"
+              className="relative group w-full max-w-[295px] sm:max-w-[380px] lg:max-w-[420px] will-change-transform transform-gpu"
             >
               {/* Corner Notches */}
-              <div className="absolute -top-3 -start-3 w-7 h-7 border-t-2 border-s-2 border-[#2563EB] dark:border-[#3B82F6] z-30 pointer-events-none shadow-[0_0_12px_rgba(37,99,235,0.4)]" />
-              <div className="absolute -top-3 -end-3 w-7 h-7 border-t-2 border-e-2 border-[#2563EB] dark:border-[#3B82F6] z-30 pointer-events-none shadow-[0_0_12px_rgba(37,99,235,0.4)]" />
-              <div className="absolute -bottom-3 -start-3 w-7 h-7 border-b-2 border-s-2 border-[#2563EB] dark:border-[#3B82F6] z-30 pointer-events-none shadow-[0_0_12px_rgba(37,99,235,0.4)]" />
-              <div className="absolute -bottom-3 -end-3 w-7 h-7 border-b-2 border-e-2 border-[#2563EB] dark:border-[#3B82F6] z-30 pointer-events-none shadow-[0_0_12px_rgba(37,99,235,0.4)]" />
+              <div className="hidden sm:block absolute -top-3 -start-3 w-7 h-7 border-t-2 border-s-2 border-[#2563EB] dark:border-[#3B82F6] z-30 pointer-events-none shadow-[0_0_12px_rgba(37,99,235,0.4)]" />
+              <div className="hidden sm:block absolute -top-3 -end-3 w-7 h-7 border-t-2 border-e-2 border-[#2563EB] dark:border-[#3B82F6] z-30 pointer-events-none shadow-[0_0_12px_rgba(37,99,235,0.4)]" />
+              <div className="hidden sm:block absolute -bottom-3 -start-3 w-7 h-7 border-b-2 border-s-2 border-[#2563EB] dark:border-[#3B82F6] z-30 pointer-events-none shadow-[0_0_12px_rgba(37,99,235,0.4)]" />
+              <div className="hidden sm:block absolute -bottom-3 -end-3 w-7 h-7 border-b-2 border-e-2 border-[#2563EB] dark:border-[#3B82F6] z-30 pointer-events-none shadow-[0_0_12px_rgba(37,99,235,0.4)]" />
 
-              {/* Continuous Pulsing Ambient Radar Halo */}
+              {/* Continuous Pulsing Ambient Radar Halo (Desktop only) */}
               <motion.div
                 animate={{ scale: [1, 1.08, 1], opacity: [0.4, 0.75, 0.4] }}
                 transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -inset-4 rounded-3xl bg-[#2563EB]/15 dark:bg-[#2563EB]/20 blur-2xl -z-10"
+                className="hidden sm:block absolute -inset-4 rounded-3xl bg-[#2563EB]/15 dark:bg-[#2563EB]/20 blur-2xl -z-10"
               />
 
-              {/* Chassis Housing Frame */}
-              <div className="relative p-3.5 sm:p-4 rounded-3xl bg-white/95 dark:bg-[#0D131F]/90 border border-slate-200 dark:border-white/15 backdrop-blur-2xl shadow-xl shadow-slate-200/60 dark:shadow-[0_20px_50px_rgba(0,0,0,0.8)] transition-all duration-300 hover:border-[#2563EB]/60">
+              {/* Chassis Housing Frame (No backdrop-blur on animated parent to prevent image flicker) */}
+              <div className="relative p-3.5 sm:p-4 rounded-3xl bg-white dark:bg-[#0D131F] border border-slate-200 dark:border-white/15 shadow-xl shadow-slate-200/60 dark:shadow-[0_20px_50px_rgba(0,0,0,0.8)] transition-colors duration-300 hover:border-[#2563EB]/60">
                 
                 {/* Hardware Telemetry Header */}
                 <div className="px-3.5 py-2 mb-3 rounded-xl bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-600 dark:text-slate-300">
@@ -246,13 +246,13 @@ export function HeroSection() {
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-black/20 pointer-events-none" />
 
                   {/* Coordinates HUD */}
-                  <div className="absolute top-3 end-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-900/90 dark:bg-[#080B11]/90 backdrop-blur-md text-[#60A5FA] text-[10px] font-mono border border-[#2563EB]/40 shadow-md">
+                  <div className="absolute top-3 end-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-900/95 dark:bg-[#080B11]/95 text-[#60A5FA] text-[10px] font-mono border border-[#2563EB]/40 shadow-md">
                     <Compass className="w-3 h-3 text-[#3B82F6]" />
                     <span>15°26&apos;N 45°19&apos;E</span>
                   </div>
 
                   {/* Verified Identity Terminal Badge */}
-                  <div className="absolute bottom-3 start-3 end-3 p-3 rounded-xl bg-slate-900/90 dark:bg-[#080B11]/90 backdrop-blur-md border border-white/15 text-white flex items-center justify-between shadow-lg">
+                  <div className="absolute bottom-3 start-3 end-3 p-3 rounded-xl bg-slate-900/95 dark:bg-[#080B11]/95 border border-white/15 text-white flex items-center justify-between shadow-lg">
                     <div className="flex items-center gap-2">
                       <ShieldCheck className="w-4 h-4 text-[#3B82F6]" />
                       <span className="text-xs font-bold tracking-wide">
@@ -289,14 +289,14 @@ export function HeroSection() {
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.2 }}
+          viewport={{ once: false, amount: 0.05 }}
           transition={{ duration: 0.6 }}
           className="grid grid-cols-1 md:grid-cols-3 gap-5 pt-8 border-t border-slate-200 dark:border-white/10"
         >
           <motion.div
             animate={{ y: [0, -4, 0] }}
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-            className="group p-6 rounded-2xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 backdrop-blur-xl shadow-md shadow-slate-200/50 dark:shadow-none cyber-card-hover relative overflow-hidden transition-all duration-300"
+            className="group p-6 rounded-2xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-md shadow-slate-200/50 dark:shadow-none cyber-card-hover relative overflow-hidden transition-all duration-300"
           >
             <div className="flex items-center justify-between mb-3">
               <span className="text-xs font-mono font-bold text-[#2563EB] dark:text-[#60A5FA] uppercase tracking-widest">
@@ -317,7 +317,7 @@ export function HeroSection() {
           <motion.div
             animate={{ y: [0, -4, 0] }}
             transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 0.4 }}
-            className="group p-6 rounded-2xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 backdrop-blur-xl shadow-md shadow-slate-200/50 dark:shadow-none cyber-card-hover relative overflow-hidden transition-all duration-300"
+            className="group p-6 rounded-2xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-md shadow-slate-200/50 dark:shadow-none cyber-card-hover relative overflow-hidden transition-all duration-300"
           >
             <div className="flex items-center justify-between mb-3">
               <span className="text-xs font-mono font-bold text-[#2563EB] dark:text-[#60A5FA] uppercase tracking-widest">
@@ -338,7 +338,7 @@ export function HeroSection() {
           <motion.div
             animate={{ y: [0, -4, 0] }}
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 0.8 }}
-            className="group p-6 rounded-2xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 backdrop-blur-xl shadow-md shadow-slate-200/50 dark:shadow-none cyber-card-hover relative overflow-hidden transition-all duration-300"
+            className="group p-6 rounded-2xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-md shadow-slate-200/50 dark:shadow-none cyber-card-hover relative overflow-hidden transition-all duration-300"
           >
             <div className="flex items-center justify-between mb-3">
               <span className="text-xs font-mono font-bold text-[#2563EB] dark:text-[#60A5FA] uppercase tracking-widest">

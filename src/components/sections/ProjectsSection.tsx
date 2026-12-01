@@ -190,11 +190,11 @@ export function ProjectsSection() {
                 layout
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: false, amount: 0.15 }}
+                viewport={{ once: false, amount: 0.05 }}
                 exit={{ opacity: 0, scale: 0.95 }}
                 transition={{ duration: 0.4 }}
                 whileHover={{ y: -5, transition: { duration: 0.25 } }}
-                className="group rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_20px_45px_rgba(37,99,235,0.25)] overflow-hidden flex flex-col justify-between transition-all duration-300"
+                className="group rounded-3xl bg-white/95 dark:bg-[#0D131F]/80 border border-slate-200/80 dark:border-white/10 md:backdrop-blur-xl shadow-lg dark:cyber-card-shadow hover:border-[#2563EB]/50 hover:shadow-[0_20px_45px_rgba(37,99,235,0.25)] overflow-hidden flex flex-col justify-between transition-all duration-300"
               >
                 {/* Visual Mockup Header */}
                 <div className="min-h-[215px] sm:h-64 relative overflow-hidden bg-slate-100 dark:bg-[#080B11]">

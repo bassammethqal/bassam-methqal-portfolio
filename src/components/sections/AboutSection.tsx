@@ -37,9 +37,9 @@ export function AboutSection() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.2 }}
+          viewport={{ once: false, amount: 0.05 }}
           transition={{ duration: 0.7 }}
-          className="mb-14 sm:mb-16 p-8 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 border-s-4 border-s-[#2563EB] backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-2xl relative overflow-hidden"
+          className="mb-14 sm:mb-16 p-8 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 border-s-4 border-s-[#2563EB] md:backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-2xl relative overflow-hidden"
         >
           <div className="max-w-4xl">
             <div className="flex items-center gap-2 text-xs font-mono text-[#2563EB] dark:text-[#60A5FA] mb-3 font-bold">
@@ -66,11 +66,11 @@ export function AboutSection() {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.2 }}
+            viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6 }}
             className="lg:col-span-5 space-y-6"
           >
-            <div className="p-7 sm:p-8 rounded-3xl bg-white/95 dark:bg-[#0D131F]/85 border border-slate-200 dark:border-white/10 backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-2xl relative overflow-hidden">
+            <div className="p-7 sm:p-8 rounded-3xl bg-white/95 dark:bg-[#0D131F]/85 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-2xl relative overflow-hidden">
               {/* Dossier Header Tag */}
               <div className="flex items-center justify-between pb-5 border-b border-slate-200 dark:border-white/10 mb-6">
                 <div className="flex items-center gap-2">
@@ -135,10 +135,10 @@ export function AboutSection() {
                   key={idx}
                   initial={{ opacity: 0, y: 25 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: false, amount: 0.15 }}
+                  viewport={{ once: false, amount: 0.05 }}
                   transition={{ duration: 0.6, delay: idx * 0.1 }}
                   whileHover={{ y: -4, transition: { duration: 0.25 } }}
-                  className="group p-7 sm:p-8 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 backdrop-blur-xl shadow-md shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_15px_35px_rgba(37,99,235,0.2)] relative overflow-hidden transition-all duration-300"
+                  className="group p-7 sm:p-8 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-md shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_15px_35px_rgba(37,99,235,0.2)] relative overflow-hidden transition-all duration-300"
                 >
                   <div className="flex items-start justify-between gap-4 mb-4">
                     <div className="p-3.5 rounded-2xl bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 shadow-xs shrink-0 group-hover:scale-105 transition-transform">
