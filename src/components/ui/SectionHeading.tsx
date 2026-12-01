@@ -50,7 +50,7 @@ export function SectionHeading({
         )}
         <span className="hidden sm:inline-block w-8 h-px bg-slate-300 dark:bg-white/10" />
         {subtitle && (
-          <span className="text-xs sm:text-[12px] font-mono font-bold tracking-[0.2em] uppercase text-[#2563EB] dark:text-[#60A5FA]">
+          <span className="text-xs sm:text-[12px] font-mono font-bold ltr:tracking-[0.2em] rtl:tracking-normal uppercase text-[#2563EB] dark:text-[#60A5FA]">
             {subtitle}
           </span>
         )}

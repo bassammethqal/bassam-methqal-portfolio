@@ -18,6 +18,14 @@ export default function Home() {
 
   return (
     <main className="relative min-h-screen transition-colors duration-500 overflow-x-hidden bg-slate-50 dark:bg-[#080B11] text-slate-900 dark:text-[#F8FAFC] selection:bg-[#2563EB] selection:text-white">
+      {/* WCAG Skip-to-Content Keyboard Link */}
+      <a
+        href="#about"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:start-4 focus:z-[100] focus:px-4 focus:py-2.5 focus:rounded-xl focus:bg-[#2563EB] focus:text-white focus:font-bold focus:shadow-lg"
+      >
+        Skip to content
+      </a>
+
       {/* Unified Ambient Atmosphere (Single Signature Color: Electric Blue) */}
       <div className="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
         {/* Lightweight radial glow for mobile + full blur orbs on desktop */}
@@ -33,6 +41,8 @@ export default function Home() {
         <div className="hidden md:block absolute -bottom-32 start-1/3 w-[600px] h-[600px] rounded-full bg-[#2563EB]/[0.04] dark:bg-[#2563EB]/[0.06] blur-[150px]" />
         {/* Fine Architectural Blueprint Grid */}
         <div className="absolute inset-0 bg-cyber-grid opacity-25 dark:opacity-40" />
+        {/* Subtle Editorial Grain Texture */}
+        <div className="absolute inset-0 bg-noise-subtle opacity-[0.025] dark:opacity-[0.035]" />
       </div>
 
       {/* Navigation Bar */}

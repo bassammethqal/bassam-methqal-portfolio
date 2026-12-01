@@ -187,25 +187,25 @@ export function InterestsSection() {
             viewport={{ once: false, amount: 0.05 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             whileHover={{ y: -5, transition: { duration: 0.25 } }}
-            className="lg:col-span-5 group p-8 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
+            className="lg:col-span-5 group p-6 sm:p-10 rounded-3xl bg-white/90 dark:bg-[#0D131F]/80 border border-slate-200 dark:border-white/10 md:backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-[#2563EB]/50 hover:shadow-[0_20px_50px_rgba(37,99,235,0.2)] flex flex-col justify-between relative overflow-hidden transition-all duration-300"
           >
             <div>
-              <div className="flex items-center justify-between mb-6">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
                 <div className="flex items-center gap-3">
-                  <div className="p-3.5 rounded-2xl bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 group-hover:border-[#2563EB]/50 transition-all shadow-xs">
+                  <div className="p-3 rounded-2xl bg-slate-100 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 group-hover:border-[#2563EB]/50 transition-all shadow-xs shrink-0">
                     {getInterestIcon(aiItem.id)}
                   </div>
-                  <span className="text-xs font-mono font-bold text-[#2563EB] dark:text-[#60A5FA] uppercase tracking-widest">
+                  <span className="text-[11px] sm:text-xs font-mono font-bold text-[#2563EB] dark:text-[#60A5FA] uppercase tracking-widest whitespace-nowrap">
                     PAVILION // 03
                   </span>
                 </div>
-                <div className="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-[#080B11] text-[10px] font-mono text-[#2563EB] dark:text-[#60A5FA] border border-slate-200 dark:border-[#2563EB]/30">
+                <div className="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-[#080B11] text-[10px] font-mono text-[#2563EB] dark:text-[#60A5FA] border border-slate-200 dark:border-[#2563EB]/30 whitespace-nowrap">
                   <BrainCircuit className="w-3 h-3 text-[#2563EB] dark:text-[#3B82F6]" />
                   <span>LLM // PIPELINE</span>
                 </div>
               </div>
 
-              <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mb-3.5 group-hover:text-[#2563EB] dark:group-hover:text-[#60A5FA] transition-colors font-thmanyah">
+              <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mb-3.5 group-hover:text-[#2563EB] dark:group-hover:text-[#60A5FA] transition-colors font-serifDisplay">
                 {aiItem.title}
               </h3>
 
@@ -213,10 +213,10 @@ export function InterestsSection() {
                 {aiItem.description}
               </p>
 
-              {/* AI Streaming Telemetry Simulation */}
-              <div className="p-4 rounded-2xl bg-slate-100/90 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 font-mono text-xs space-y-2 mb-6">
-                <div className="flex items-center justify-between text-[10px] text-slate-500 pb-2 border-b border-slate-200 dark:border-white/5">
-                  <span className="text-[#2563EB] dark:text-[#60A5FA] flex items-center gap-1.5">
+              {/* AI Streaming Telemetry Simulation (Clean LTR layout) */}
+              <div dir="ltr" className="p-4 rounded-2xl bg-slate-100/90 dark:bg-[#080B11] border border-slate-200 dark:border-white/10 font-mono text-xs space-y-2 mb-6 text-left overflow-x-auto">
+                <div className="flex items-center justify-between gap-2 text-[10px] text-slate-500 pb-2 border-b border-slate-200 dark:border-white/5 whitespace-nowrap">
+                  <span className="text-[#2563EB] dark:text-[#60A5FA] flex items-center gap-1.5 font-bold">
                     <span className="relative flex h-2 w-2">
                       <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#2563EB] opacity-75" />
                       <span className="relative inline-flex rounded-full h-2 w-2 bg-[#2563EB]" />
@@ -225,13 +225,13 @@ export function InterestsSection() {
                   </span>
                   <span className="text-[#2563EB] dark:text-[#3B82F6]">LATENCY: 12ms</span>
                 </div>
-                <div className="text-[11px] text-slate-800 dark:text-slate-200">
+                <div className="text-[11px] text-slate-800 dark:text-slate-200 whitespace-nowrap">
                   &gt; model: <span className="text-[#2563EB] dark:text-[#60A5FA]">&quot;gemini-3.8-flash&quot;</span>
                 </div>
                 <div className="text-[11px] text-[#2563EB] dark:text-[#60A5FA]">
-                  &gt; query: &quot;الهيكلة المثالية لمنظومة CIS&quot;
+                  &gt; query: <span dir="rtl" className="inline-block">&quot;الهيكلة المثالية لمنظومة CIS&quot;</span>
                 </div>
-                <div className="text-[10px] text-slate-500 dark:text-slate-400 italic">
+                <div className="text-[10px] text-slate-500 dark:text-slate-400 italic whitespace-nowrap">
                   ✓ Response token generated: 142 tokens/sec
                 </div>
               </div>

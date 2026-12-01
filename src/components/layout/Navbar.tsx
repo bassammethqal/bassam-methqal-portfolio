@@ -8,19 +8,49 @@ import { Button } from "@/components/ui/Button";
 import { portfolioData } from "@/data/portfolio-data";
 import { Menu, X, ArrowUpRight, Activity, Github } from "lucide-react";
 import { cn } from "@/utils/cn";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useScroll, useSpring } from "framer-motion";
 
 export function Navbar() {
   const { t, language } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("#hero");
+
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, {
+    stiffness: 220,
+    damping: 30,
+    restDelta: 0.001,
+  });
 
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
     };
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const sectionIds = ["hero", "about", "interests", "skills", "projects", "journey", "education", "contact"];
+    const observers: IntersectionObserver[] = [];
+
+    sectionIds.forEach((id) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            setActiveSection(`#${id}`);
+          }
+        },
+        { rootMargin: "-35% 0px -55% 0px", threshold: 0.01 }
+      );
+      observer.observe(el);
+      observers.push(observer);
+    });
+
+    return () => observers.forEach((obs) => obs.disconnect());
   }, []);
 
   const navLinks = [
@@ -43,6 +73,11 @@ export function Navbar() {
           : "bg-white/55 dark:bg-[#080B11]/55 border-slate-200/50 dark:border-white/5 py-4"
       )}
     >
+      {/* Top Scroll Reading Progress Bar */}
+      <motion.div
+        className="absolute top-0 inset-x-0 h-[2px] bg-[#2563EB] origin-left z-50"
+        style={{ scaleX }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-2 sm:gap-4">
           {/* Brand Monogram & Name */}
@@ -69,20 +104,29 @@ export function Navbar() {
             </div>
           </a>
 
-          {/* Desktop Navigation Links (Glassmorphic Pill Container) */}
+          {/* Desktop Navigation Links (Glassmorphic Pill Container with Active Scroll-Spy) */}
           <nav
             className="hidden xl:flex items-center gap-0.5 p-1.5 rounded-2xl bg-white/60 dark:bg-[#0D131F]/60 border border-slate-200/80 dark:border-white/10 backdrop-blur-xl shadow-xs"
             aria-label="Main Navigation"
           >
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="px-3 py-1.5 text-xs font-bold text-slate-700 dark:text-slate-300 hover:text-[#2563EB] dark:hover:text-[#60A5FA] hover:bg-[#2563EB]/10 dark:hover:bg-white/5 rounded-xl transition-all duration-200 whitespace-nowrap"
-              >
-                {link.label}
-              </a>
-            ))}
+            {navLinks.map((link) => {
+              const isActive = activeSection === link.href;
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  aria-current={isActive ? "page" : undefined}
+                  className={cn(
+                    "px-3 py-1.5 text-xs font-bold rounded-xl transition-all duration-200 whitespace-nowrap",
+                    isActive
+                      ? "bg-[#2563EB] text-white shadow-[0_0_15px_rgba(37,99,235,0.35)]"
+                      : "text-slate-700 dark:text-slate-300 hover:text-[#2563EB] dark:hover:text-[#60A5FA] hover:bg-[#2563EB]/10 dark:hover:bg-white/5"
+                  )}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
           </nav>
 
           {/* Actions: Theme Toggle + Language Switcher + GitHub + Contact CTA + Mobile Menu Button */}

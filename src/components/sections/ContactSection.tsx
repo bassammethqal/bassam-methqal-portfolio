@@ -323,7 +323,7 @@ export function ContactSection() {
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
                   {formStatus === "error" && (
-                    <div className="p-4 sm:p-5 rounded-2xl bg-[#2563EB]/10 border border-[#2563EB]/30 text-sm text-slate-800 dark:text-slate-200 space-y-3">
+                    <div role="status" aria-live="polite" className="p-4 sm:p-5 rounded-2xl bg-[#2563EB]/10 border border-[#2563EB]/30 text-sm text-slate-800 dark:text-slate-200 space-y-3">
                       <p className="font-bold text-slate-950 dark:text-white">
                         {language === "ar"
                           ? "لضمان وصول رسالتك فوراً وبشكل مباشر، يمكنك إرسالها الآن بضغطة زر:"
